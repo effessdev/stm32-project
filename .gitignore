@@ -1,0 +1,28 @@
+# Build output
+Debug/
+Release/
+build/
+
+# Object/intermediate files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+
+# STM32CubeIDE / Eclipse workspace metadata
+.metadata/
+RemoteSystemsTempFiles/
+.externalToolBuilders/
+.launches/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
