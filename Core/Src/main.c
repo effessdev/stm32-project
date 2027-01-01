@@ -104,7 +104,7 @@ int main(void)
     /* USER CODE BEGIN 3 */
 
 	HAL_UART_Transmit(&huart1, tx_buff, sizeof(tx_buff) - 1, 1000);
-    HAL_Delay(10000);
+    HAL_Delay(1000);
   }
   /* USER CODE END 3 */
 }
